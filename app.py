@@ -13,11 +13,26 @@ st.set_page_config(page_title="SF Departmental Spending Forecast", page_icon=":m
 ui.inject_css()
 
 pages = [
-    st.Page("app_pages/overview.py", title="Overview", icon=":material/dashboard:", default=True),
-    st.Page("app_pages/explore_data.py", title="Explore Data", icon=":material/query_stats:"),
-    st.Page("app_pages/data_preparation.py", title="Data Preparation", icon=":material/rule:"),
-    st.Page("app_pages/model_training.py", title="Model Training", icon=":material/model_training:"),
-    st.Page("app_pages/model_evaluation.py", title="Model Evaluation", icon=":material/monitoring:"),
+    st.Page("app_pages/overview.py",
+            title="Overview",
+            icon=":material/dashboard:",
+            default=True),
+
+    st.Page("app_pages/explore_data.py",
+            title="Explore Data",
+            icon=":material/query_stats:"),
+
+    st.Page("app_pages/data_preparation.py",
+            title="Data Preparation",
+            icon=":material/rule:"),
+
+    st.Page("app_pages/model_training.py",
+            title="Model Training",
+            icon=":material/model_training:"),
+
+    st.Page("app_pages/model_evaluation.py",
+            title="Model Evaluation",
+            icon=":material/monitoring:"),
 ]
 selected_page = st.navigation(pages)
 
