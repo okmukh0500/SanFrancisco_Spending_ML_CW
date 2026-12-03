@@ -1,0 +1,12 @@
+.git
+.venv
+venv
+__pycache__
+.pytest_cache
+.ipynb_checkpoints
+.streamlit/secrets.toml
+# The app only needs the prepared tables in app_data/, not the raw export or the notebook.
+Spending_and_Revenue.csv
+Spending_and_Revenue.csv.gz
+*.ipynb
+tests

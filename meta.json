@@ -1,0 +1,131 @@
+{
+  "source_file": "Spending_and_Revenue.csv.gz",
+  "source_sha256": "c35ea687b76eb0f8efe1191042055098767a6748b86426879cbe2a8a4d482503",
+  "source_size_mb": 23.6,
+  "data_as_of": "2026/11/08 11:09:40 PM",
+  "built_at_utc": "2026-12-03 12:27",
+  "versions": {
+    "python": "3.12.3",
+    "pandas": "2.2.3",
+    "numpy": "2.3.5",
+    "scikit-learn": "1.8.0"
+  },
+  "raw_rows": 781107,
+  "raw_columns": 24,
+  "file_first_year": 1999,
+  "file_last_year": 2027,
+  "first_fiscal_year": 2000,
+  "last_fiscal_year": 2026,
+  "exact_duplicates": 0,
+  "failed_amount_conversions": 0,
+  "amount_signs": {
+    "zero": 670,
+    "negative": 43992,
+    "positive": 736445
+  },
+  "target_field_missing": 0,
+  "base_rows": 618297,
+  "citywide_rows": 5333,
+  "citywide_amount": -47145585904.13,
+  "kept_adjustment_rows": 2399,
+  "kept_adjustment_amount": -43054247430.270004,
+  "primary_rows": 612964,
+  "puc_record_count": 2,
+  "puc_record_amount": -4666240891.29,
+  "paired_record_count": 360,
+  "paired_record_amount": 318700277.5800009,
+  "travel_subobject_by_year": {
+    "2000": 2456477.91,
+    "2001": 1201254.18,
+    "2002": 1413948.27,
+    "2003": 1062398.23,
+    "2004": 983101.6900000001,
+    "2005": 1311863.64,
+    "2006": 1337882.59,
+    "2007": 1435841.61,
+    "2008": 1614625.15,
+    "2009": 1463118.39,
+    "2010": 19015.77,
+    "2011": 65926.8,
+    "2012": 128265.23,
+    "2013": 31673.550000000003,
+    "2014": 47867.92,
+    "2015": -574.9100000000003,
+    "2016": 23126.289999999997,
+    "2017": 53263.15,
+    "2018": -4683318096.65,
+    "2019": 925983.41,
+    "2020": 781188.8,
+    "2021": 282580.13,
+    "2022": 249812.67,
+    "2023": 569174.08,
+    "2024": 341988.64,
+    "2025": 116869.32999999999,
+    "2026": -15741.969999999994
+  },
+  "departments": 64,
+  "panel_rows": 1482,
+  "modelling_rows": 1290,
+  "negative_totals": [
+    {
+      "Fiscal Year": 2024,
+      "Department_Code_norm": "CFC",
+      "Annual_Spending": -0.01
+    },
+    {
+      "Fiscal Year": 2008,
+      "Department_Code_norm": "CPC",
+      "Annual_Spending": -11551896.070000002
+    },
+    {
+      "Fiscal Year": 2018,
+      "Department_Code_norm": "PUC",
+      "Annual_Spending": -2889655506.6999993
+    }
+  ],
+  "zero_totals": 2,
+  "missing_lags": {
+    "Spending_Lag_1": 65,
+    "Spending_Lag_2": 129,
+    "Spending_Lag_3": 192
+  },
+  "scenarios": [
+    "Primary",
+    "PUC sensitivity",
+    "PUC + DPW sensitivity"
+  ],
+  "scenario_notes": {
+    "Primary": "All records that meet the target definition, exactly as published.",
+    "PUC sensitivity": "Primary data without the two PUC FY2018 records booked as travel costs (about -$4.67bn in total).",
+    "PUC + DPW sensitivity": "Primary data without the FY2018 records of PUC and DPW in the Clean Water capital projects fund, where the two departments offset each other."
+  },
+  "train_end_year": 2021,
+  "validation_years": [
+    2019,
+    2020,
+    2021
+  ],
+  "test_years": [
+    2022,
+    2026
+  ],
+  "grid": {
+    "max_depth": [
+      3,
+      5,
+      8,
+      10,
+      15
+    ],
+    "min_samples_leaf": [
+      3,
+      5,
+      10
+    ],
+    "n_estimators": 200,
+    "target_forms": [
+      "level",
+      "change"
+    ]
+  }
+}

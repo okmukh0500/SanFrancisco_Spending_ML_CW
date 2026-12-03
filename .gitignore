@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# The uncompressed export is larger than GitHub's 100 MB file limit.
+# The repository keeps the gzip-compressed copy (Spending_and_Revenue.csv.gz) instead.
+Spending_and_Revenue.csv
+
+# Local settings
+.streamlit/secrets.toml
+.DS_Store
